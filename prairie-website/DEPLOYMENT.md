@@ -1,0 +1,8 @@
+# Prairie Property Services deployment
+Upload the contents of this ZIP to the existing GitHub repository (preserve existing verification files and other hosting settings). Cloudflare Pages must deploy from Git with the functions directory at project root, no build command, and the site root as output directory. Direct dashboard drag-and-drop does not compile Pages Functions.
+
+## Quote email setup (required)
+Create a Resend account, verify a sending domain you control (e.g. a subdomain of prairiepropertyservices.net), and create a restricted sending API key. In Cloudflare Pages project settings, add encrypted RESEND_API_KEY and QUOTE_FROM (e.g. Prairie Property Services <quotes@your-verified-domain>). Redeploy. Do not commit credentials. Configure rate limiting for POST /api/quote in Cloudflare if available; the included honeypot is only basic spam protection. Test a real quote with and without photos, check Gmail and spam, and test a failure before announcing the site. Until configured, the form displays an error and directs customers to phone/email. No CRM integration.
+
+## SEO
+Submit https://prairiepropertyservices.net/sitemap.xml in Search Console and Bing. Confirm actual production URLs: Cloudflare Pages may redirect .html URLs to extensionless URLs; if so, update canonicals and sitemap to the final URLs consistently. Preserve existing verification records. OAI-SearchBot is allowed; GPTBot training is disallowed as a default choice. Check live crawler access, mobile layout, and PageSpeed after deployment. No ranking guarantees. Original logo and image assets are unchanged. City pages have differentiated quote guidance but would benefit from genuine local project content over time.
