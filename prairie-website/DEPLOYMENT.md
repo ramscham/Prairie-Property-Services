@@ -4,3 +4,4 @@ Replace the website files in the existing repository, preserving verification fi
 Test /api/quote in a browser: expected JSON and HTTP 405, not HTML or 404. Submit a quote with and without photos and confirm delivery to prairieservicesyeg@gmail.com. Check Resend logs and Worker logs if unsuccessful. Add rate limiting for POST /api/quote if available.
 
 Submit sitemap.xml in Search Console and Bing. Check live URLs, mobile layout, performance and indexing. No ranking guarantees. Extended-area availability should be confirmed with the business.
+Trigger Cloudflare deployment
